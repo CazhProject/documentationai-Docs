@@ -569,6 +569,11 @@
                 "icon": "calendar"
               },
               {
+                "title": "Jadwal Mengajar",
+                "path": "cards-edu/jadwal-mengajar",
+                "icon": "fa-solid:chalkboard-user"
+              },
+              {
                 "title": "Rekap Presensi",
                 "path": "cards-edu/rekap-presensi",
                 "icon": "calendar-check"
