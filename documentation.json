@@ -288,6 +288,10 @@
                 "path": "cards-school/presensi-mapel"
               },
               {
+                "title": "Rencana Materi dan Jurnal",
+                "path": "cards-school/rencana-materi"
+              },
+              {
                 "group": "Presensi Wajah",
                 "pages": [
                   {
