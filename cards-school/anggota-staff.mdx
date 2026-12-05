@@ -2,9 +2,9 @@
 title: 'Anggota: Staff'
 description: >-
   Panduan pengelolaan data staff di CARDS School: tambah dan import staff,
-  pindah shift, ubah jenis dan status, pindah instansi, unduh kartu dan surat,
-  detail staff (data, kartu, tagihan, dokumen, kesehatan), serta cetak data
-  diri.
+  pindah shift (V2), pindah data staff (ubah jenis, ubah status, pindah
+  instansi, pindah menjadi guru), unduh kartu dan surat, detail staff (data,
+  kartu, tagihan, dokumen, kesehatan), serta cetak data diri.
 ---
 ## **List Data Staff**
 
@@ -45,7 +45,7 @@ Link Video Tutorian : [https://drive.google.com/file/d/14Tp4vXjqyyqhfxeHp4kTb6O\
   - Unduh format/contoh dokumen terlebih dahulu dengan menekan tombol **Download** pada bagian **Template Staff**.
   - Isi template Excel tersebut sesuai format yang disediakan.
   - Unggah kembali file Excel yang telah diisi pada kolom _File_.
-- Klik tombol **Simpan** untuk memproses data. _(Catatan: Anda juga bisa melihat riwayat pengunggahan lewat tombol&#x20;_**_Riwayat Import_**_&#x20;di kanan atas)._
+- Klik tombol **Simpan** untuk memproses data. _(Catatan: Anda juga bisa melihat riwayat pengunggahan lewat tombol **Riwayat Import** di kanan atas)._
 
 <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786087731806-f2s4f3r97ea-Screenshot--172-.png?fm=auto&auto=compress%2Cformat" width="1366" height="638" alt="" />
 
@@ -99,6 +99,10 @@ Link Video Tutorial : [https://drive.google.com/file/d/1p0QgxLtNs85aP6BYU19YZV3
 
 ## Pindah Shift
 
+<Callout kind="info" collapsed="false">
+  Pindah Shift hanya tersedia di Dashboard School V2. Di V3, menu ini tidak ada di aksi list Staff.
+</Callout>
+
 Mengganti shift presensi yang berlaku untuk staff, secara massal maupun satuan. Shift menentukan jadwal presensi yang menjadi acuan kehadiran staff; shift baru menggantikan shift lama pada data staff yang dipilih.
 
 Link Video Tutorial : [https://drive.google.com/file/d/1v\_KUUhxlvgWq-onXLcndEdHt6RTdZYwr/view?usp=sharing](https://drive.google.com/file/d/1v_KUUhxlvgWq-onXLcndEdHt6RTdZYwr/view?usp=sharing)
@@ -137,169 +141,74 @@ Link Video Tutorial : [https://drive.google.com/file/d/1v\_KUUhxlvgWq-onXLcndEd
 
 <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786090929008-fxhxop3fmnk-Screenshot--191-.png?fm=auto&auto=compress%2Cformat" width="1366" height="632" alt="" />
 
-## Ubah Jenis
+## Pindah Data Staff
 
-Mengganti penggolongan (jenis) staff, secara massal maupun satuan. Jenis staff adalah kategori yang dibuat pada pengaturan instansi; perubahan hanya mengganti penggolongan pada data staff yang dipilih, data diri lainnya tidak berubah..
+**Ubah Jenis Staff**, **Ubah Status**, **Pindah Instansi**, dan **Pindah Jenis Staff** (memindahkan staff menjadi guru) sekarang dijalankan dari satu tombol, yaitu **Pindah Data Staff**. Satu proses bisa berisi lebih dari satu aksi. Alurnya sama di Dashboard School V2 dan V3, hanya letak tombolnya yang berbeda.
 
-Link Video Tutorial : [https://drive.google.com/file/d/1CTXKMsuVdyXp4FHdzHAg4AJ7bB9\_95qM/view?usp=sharing](https://drive.google.com/file/d/1CTXKMsuVdyXp4FHdzHAg4AJ7bB9_95qM/view?usp=sharing)
+### Di Dashboard School V2
 
-1. Login ke website
-2. Navigasi ke Menu Staff
-   - Pada menu navigasi utama di sebelah kiri, klik menu **ANGGOTA**.
-   - Pilih submenu **Staff**.
+<Steps>
+  <Step title="Pilih Staff" title-type="p">
+    Buka **Anggota** -> **Staff**, lalu centang staff. Di bar **Staff Terpilih** di bagian bawah, klik **Aksi**, lalu **Pindah Data Staff** (1). Semua staff yang dicentang harus dari instansi yang sama.
 
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786093373874-2eyjah9k1ox-Screenshot--195-.png?fm=auto&auto=compress%2Cformat" width="1366" height="623" alt="" />
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1796464417939-x84pw4iiape-pindahdata-v2-1-aksi.png?fm=auto&auto=compress%2Cformat" width="1440" height="900" alt="Aksi Pindah Data Staff di V2" />
+  </Step>
 
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786093414890-4c8lialb209-Screenshot--196-.png?fm=auto&auto=compress%2Cformat" width="1366" height="628" alt="" />
+  <Step title="Pilih Aksi" title-type="p">
+    Di modal **Pilih Aksi Pindah Data**, centang satu atau beberapa aksi (1). Aksi yang tidak boleh digabung otomatis tidak bisa dicentang. Klik **Lanjut** (2).
 
-3. Menyaring Data Staff&#x20;
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1796464423480-ensa932syam-pindahdata-v2-2-modal.png?fm=auto&auto=compress%2Cformat" width="1440" height="900" alt="Pilih Aksi Pindah Data" />
+  </Step>
 
-- Klik tombol **Filter** di atas tabel.
-- Tentukan kriteria pencarian (misalnya: _Instansi_, _Jenis Staff_ saat ini, atau _Status_ **Aktif**).
-- Hasil penyaringan akan menampilkan daftar staff sesuai filter yang dipasang.
+  <Step title="Isi Form dan Simpan" title-type="p">
+    Form menampilkan isian untuk setiap aksi yang dicentang (1). Isi semuanya, lalu klik **Simpan** (2). Klik **Kembali** untuk mengubah pilihan aksi.
 
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786093574918-vnyy7jx54t-Screenshot--197-.png?fm=auto&auto=compress%2Cformat" width="1366" height="628" alt="" />
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1796464429078-akv7op5t1pt-pindahdata-v2-3-form.png?fm=auto&auto=compress%2Cformat" width="1440" height="900" alt="Form Pindah Data Staff" />
+  </Step>
 
-4. Memilih Staff yang Akan Diubah
+  <Step title="Cek Hasilnya" title-type="p">
+    Muncul notifikasi berhasil (1), dan list staff langsung memakai data terbaru.
 
-- Untuk memilih seluruh staff yang tampil di tabel sekaligus, beri tanda centang (✓) pada **kotak paling atas** (di samping header kolom _Nama_).
-- Atau, Anda dapat mencentang satu per satu kotak di sebelah kiri nama staff yang diinginkan.
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1796464434930-g7vlxm509v6-pindahdata-v2-4-berhasil.png?fm=auto&auto=compress%2Cformat" width="1440" height="900" alt="Notifikasi berhasil" />
+  </Step>
+</Steps>
 
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786093736068-rrq67624dv-Screenshot--200-.png?fm=auto&auto=compress%2Cformat" width="1366" height="633" alt="" />
+### Di Dashboard School V3
 
-5. Mengakses Fitur Ubah Jenis Staff
+Buka **Anggota** -> **Staff**, centang staff, lalu klik **Pindah Data Staff** di atas tabel. Modalnya sama seperti di V2. Contoh form Pindah Jenis Staff di V3 (1), lalu klik **Simpan** (2):
 
-- Setelah staff dipilih, bilah tindakan massal akan muncul di bagian atas tabel.
-- Klik tombol **Ubah Jenis Staff**.
+<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1796464484220-k5b571whryn-pindahdata-v3-7-staff.png?fm=auto&auto=compress%2Cformat" width="1440" height="900" alt="Form Pindah Jenis Staff V3" />
 
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786093664275-b2n8nwteal-Screenshot--201-.png?fm=auto&auto=compress%2Cformat" width="1366" height="637" alt="" />
+### Aturan Memilih Aksi
 
-6. Memilih Jenis Staff Baru & Menyimpan
+| Aksi                   | Bisa digabung dengan                                              |
+| ---------------------- | ----------------------------------------------------------------- |
+| **Ubah Jenis Staff**   | Ubah Status. Tidak bisa bersama Pindah Instansi.                  |
+| **Ubah Status**        | Ubah Jenis Staff, Pindah Instansi, atau Pindah Jenis Staff.       |
+| **Pindah Instansi**    | Ubah Status. Isi Instansi tujuan dan Jenis Staff di instansi itu. |
+| **Pindah Jenis Staff** | Ubah Status saja.                                                 |
 
-- Pada jendela _pop-up_ **Ubah Jenis Staff**, buka menu _dropdown_ pada bagian **Jenis Staff**.
-- Pilih kategori/jenis staff yang baru (contoh: **Staff Tata Usaha**).
-- Klik tombol biru **Simpan**.
+### Memindahkan Staff Menjadi Guru
 
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786093885071-ri5etwnbi9h-Screenshot--202-.png?fm=auto&auto=compress%2Cformat" width="1366" height="638" alt="" />
+Centang **Pindah Jenis Staff**, lalu isi form:
 
-7. Verifikasi Hasil Perubahan
+- **Instansi**: default instansi asal staff, boleh diganti ke instansi lain.
+- **Jenis Anggota**: otomatis **Guru**.
+- **Jenis Guru**: berisi jenis guru di instansi yang dipilih.
 
-- Tabel akan secara otomatis memperbarui data.
-- Anda dapat menggunakan **Filter, Pencarian,&#xA0;**&#x61;tau melihat kolom **Jenis Staff** pada tabel untuk memastikan kategori jenis staff milik anggota terpilih telah berhasil diperbarui
-- Untuk mengekspor dan mengedit data tersebut anda bisa mengklik tombol excel dan pensil yang ada disebelah kanan dashboar .
+Setelah disimpan, muncul pesan **"Berhasil memindahkan \{jumlah} staff menjadi guru"**. Data pindah dari list Staff ke list Guru, dengan **nomor kartu yang sama**. Tidak ada kartu atau data anggota baru yang dibuat. Status ikut terbawa.
 
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786093970792-hm5cf8h99ul-Screenshot--203-.png?fm=auto&auto=compress%2Cformat" width="1366" height="631" alt="" />
+<Callout kind="info" collapsed="false">
+  Data guru mewajibkan **Jenis Kelamin**, **No HP**, dan **No Induk**. Staff yang belum punya data itu ditolak saat dipindah menjadi guru, jadi lengkapi dulu di detail staff. Akun Pengguna Dashboard School milik staff tidak berubah otomatis. Untuk memindahkan guru menjadi staff, lihat [Anggota: Guru](/cards-school/anggota-guru#pindah-data-guru).
+</Callout>
 
-## Ubah Status
+### Pesan yang Mungkin Muncul
 
-Mengubah status keanggotaan staff antara Aktif dan Tidak Aktif, secara massal maupun satuan, misalnya menonaktifkan staff yang berhenti bekerja. Data staff tetap tersimpan dan status dapat diubah kembali kapan saja melalui aksi yang sama.
-
-Link Video Tutorial : [https://drive.google.com/file/d/19eVMvAafSY65OVKaLyAQp5ZfzGopBrbj/view?usp=sharing](https://drive.google.com/file/d/19eVMvAafSY65OVKaLyAQp5ZfzGopBrbj/view?usp=sharing)
-
-1. Login Ke Website
-2. Navigasi ke Menu Staff
-   - Pada menu navigasi utama di sebelah kiri, klik menu **ANGGOTA**.
-   - Pilih submenu **Staff**.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786094552767-vy13ckzbi6-Screenshot--204-.png?fm=auto&auto=compress%2Cformat" width="1366" height="626" alt="" />
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786094583357-end08gz0tw5-Screenshot--205-.png?fm=auto&auto=compress%2Cformat" width="1366" height="629" alt="" />
-
-3. Menyaring Data Staff&#x20;
-
-- Klik tombol **Filter** di atas tabel.
-- Tentukan kriteria pencarian (misalnya memilih _Instansi_, _Jenis Staff_, atau _Status_ tertentu).
-- Tabel akan menampilkan daftar staff sesuai filter yang dipilih.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786094657531-891h182ud2o-Screenshot--207-.png?fm=auto&auto=compress%2Cformat" width="1366" height="630" alt="" />
-
-4. Memilih Staff yang Akan Diubah Statusnya
-
-- **Pilih Semua:** Centang kotak paling atas (di samping header kolom _Nama_) untuk memilih seluruh staff yang tampil di tabel.
-- **Pilih Spesifik:** Centang kotak di sebelah kiri nama staff tertentu yang ingin Anda ubah statusnya (misalnya memilih _Vernon_ saja).
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786094738128-c7xucmsb2e-Screenshot--208-.png?fm=auto&auto=compress%2Cformat" width="1366" height="626" alt="" />
-
-5. Mengakses Fitur Ubah Status
-
-- Setelah staff dipilih, tombol tindakan massal akan muncul di atas tabel.
-- Klik tombol **Ubah Status**.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786094807779-gwcbc6gtw2-Screenshot--210-.png?fm=auto&auto=compress%2Cformat" width="1366" height="630" alt="" />
-
-6. Memilih Status Baru & Menyimpan
-
-- Pada jendela _pop-up_ **Ubah Status**, buka opsi pada bagian **Status**.
-- Pilih status yang diinginkan: **Aktif** atau **Tidak Aktif**.
-- Klik tombol biru **Simpan**.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786094874993-rrfu8ktjuq-Screenshot--211-.png?fm=auto&auto=compress%2Cformat" width="1366" height="634" alt="" />
-
-7. Menjelajah Fitur Ekspor Data (Excel)
-
-- Jika Anda ingin mengunduh daftar data staff yang ada di tabel, klik tombol hijau **Excel** yang terletak di bagian kanan atas tabel.
-- Sistem akan memproses dan mengunduh berkas laporan format Excel secara otomatis.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786094975317-3h4z8cox1gj-Screenshot--215-.png?fm=auto&auto=compress%2Cformat" width="1366" height="624" alt="" />
-
-
-
-## Pindah Instansi
-
-Memindahkan pengelolaan data staff dari instansi saat ini ke instansi lain dalam lembaga, secara massal maupun satuan. Setelah dipindah, staff tampil dan dikelola melalui daftar staff instansi tujuan.
-
-Link Video Tutorial : [https://drive.google.com/file/d/1\_fQBgOCe47V5KrvKz6hgNavexpiCqlEZ/view?usp=sharing](https://drive.google.com/file/d/1_fQBgOCe47V5KrvKz6hgNavexpiCqlEZ/view?usp=sharing)
-
-1. Login ke Website
-2. Navigasi ke Menu Staff
-   - Pada menu navigasi sebelah kiri, klik menu **ANGGOTA**.
-   - Pilih submenu **Staff**.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786102480595-lvhz553dh9-Screenshot--216-.png?fm=auto&auto=compress%2Cformat" width="1366" height="671" alt="" />
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786102510064-vrh5ijm2z4-Screenshot--217-.png?fm=auto&auto=compress%2Cformat" width="1366" height="637" alt="" />
-
-3. Menyaring Data Staff&#x20;
-
-- Klik tombol **Filter** di atas tabel.
-- Pilih kriteria pencarian (misalnya menyaring berdasarkan _Instansi_ dan _Jenis Staff_).
-- Tabel akan menampilkan daftar staff yang sesuai dengan kriteria.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786102590530-6cjiq2soezk-Screenshot--218-.png?fm=auto&auto=compress%2Cformat" width="1366" height="634" alt="" />
-
-4. Memilih Staff yang Akan Dipindahkan
-
-- Centang kotak paling atas (di samping header _Nama_) untuk memilih seluruh staff yang tampil.
-- Atau centang satu per satu pada kotak di sebelah kiri nama staff yang diinginkan
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786102686544-stj5oblhu2m-Screenshot--219-.png?fm=auto&auto=compress%2Cformat" width="1366" height="633" alt="" />
-
-5. Mengakses Fitur Pindah Instansi
-
-- Setelah staff dipilih, tombol tindakan massal akan muncul di bagian atas tabel.
-- Klik tombol **Pindah Instansi**.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786102764354-ntmewi4cqb-Screenshot--220-.png?fm=auto&auto=compress%2Cformat" width="1366" height="632" alt="" />
-
-6. Menentukan Instansi & Jenis Staff Baru
-
-- Pada jendela _pop-up_ **Pindah Instansi**, pilih nama instansi tujuan pada bagian **Instansi** (contoh: _Yayasan New School_).
-- Selanjutnya, tentukan peran atau kategori baru pada bagian **Jenis Staff** (contoh: _Guru Honorer_).
-- Klik tombol biru **Simpan** untuk menerapkan perubahan.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786102872760-l0frqbzenu-Screenshot--221-.png?fm=auto&auto=compress%2Cformat" width="1366" height="626" alt="" />
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786102902114-q04nwn466j8-Screenshot--222-.png?fm=auto&auto=compress%2Cformat" width="1366" height="630" alt="" />
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786102927696-r04xrgh01fl-Screenshot--223-.png?fm=auto&auto=compress%2Cformat" width="1366" height="634" alt="" />
-
-7. Verifikasi & Pencarian Data
-
-- Setelah berhasil dipindahkan, data staff akan diperbarui di sistem.
-- Anda dapat menggunakan kolom pencarian **Cari** di atas tabel untuk memverifikasi atau menemukan data staff tertentu dengan cepat.
-- Untuk mengekspor dan mengedit data anda bisa mengklik tombol excel dan pensin
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786103013032-6e2rnzk1vft-Screenshot--229-.png?fm=auto&auto=compress%2Cformat" width="1366" height="632" alt="" />
+| Pesan                                                                             | Artinya                                                                                                       |
+| --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| **Semua staff yang dipilih harus dari instansi yang sama**                        | Staff yang dicentang berasal dari instansi berbeda.                                                           |
+| **Nomor kartu \{nomor kartu} milik \{nama} sudah terdaftar di \{nama instansi}.** | Nomor kartu sudah dipakai data lain di instansi tujuan.                                                       |
+| **\{jumlah} staff gagal dipindahkan**                                             | Ada staff yang tidak lolos pengecekan. Tidak ada data yang diubah. Perbaiki data di daftar, lalu simpan lagi. |
 
 ## Unduh Kartu
 
@@ -474,8 +383,6 @@ Link Video Tutorial : [https://drive.google.com/file/d/1nC3RfGDAyNA4w8E9ZMit1f9u
 
 <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786430709350-z67d4a2s6nd-pasted-image-1786430703242.png?fm=auto&auto=compress%2Cformat" width="1366" height="636" alt="" />
 
-
-
 ### Staff Detail - Improvement Data Diri
 
 Panduan staff detail - improvement data diri di CARDS School: data diri ditambahkan pendidikan terakhir, jabatan fungsional, jabatan struktural → update wording. Jabatan, NUPTK, Shift.
@@ -565,8 +472,6 @@ Improvement Data Diri digunakan untuk mengelola informasi detail setiap staff. M
   </Step>
 </Steps>
 
-
-
 ### Kartu
 
 Buka tab **Kartu** pada detail staff. Admin dapat:
@@ -649,8 +554,6 @@ Admin memiliki kemampuan untuk memonitoring kartu Staff. Langkah untuk akses kar
   </Step>
 </Steps>
 
-
-
 ### Tagihan
 
 Buka tab **Tagihan** pada detail staff. Admin dapat melihat daftar data [tagihan](/referensi/glosarium#tagihan) yang dimiliki oleh staff tersebut.
@@ -709,8 +612,6 @@ Admin memiliki kemampuan untuk memonitoring tagihan Staff. Langkah untuk akses t
     <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1787908620375-tp45ru81swr-pasted-image-1787908618333.jpeg?fm=auto&auto=compress%2Cformat" width="1920" height="897" alt="" />
   </Step>
 </Steps>
-
-
 
 ### Dokumen
 
@@ -797,8 +698,6 @@ Admin memiliki kemampuan untuk mengelola dokumen Staff. Langkah untuk akses doku
     <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1787908849486-awgk32nm4hl-pasted-image-1787908847819.jpeg?fm=auto&auto=compress%2Cformat" width="1600" height="745" alt="" />
   </Step>
 </Steps>
-
-
 
 ### Kesehatan
 
@@ -889,8 +788,6 @@ Pada halaman kesehatan, admin dapat mengelola daftar riwayat kesehatan staff, an
     <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1787909085500-z00e5whbldo-pasted-image-1787909083823.jpeg?fm=auto&auto=compress%2Cformat" width="1920" height="893" alt="" />
   </Step>
 </Steps>
-
-
 
 ## Cetak Data Diri
 
