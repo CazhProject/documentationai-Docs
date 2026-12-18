@@ -1,154 +1,67 @@
 ---
 title: Akun GL
 description: >-
-  Panduan mengelola data Akun GL di CARDS School: melihat daftar, menambah,
-  mengubah, menghapus, serta menyebarkan akun GL ke semua kantor.
+  Panduan mengelola Akun GL di CARDS School: melihat daftar, mencari, menambah,
+  mengubah, dan menghapus akun GL per kantor.
 ---
+Akun GL adalah akun pembukuan per kantor. Satu akun ditampilkan lengkap dengan nama kantornya, buku besarnya, nomor akun, posisi normal, dan statusnya.
 
+## Melihat dan mencari
 
-**List Akun GL**
+<Steps>
+  <Step title="Buka menu Akun GL">
+    Login ke website, klik menu **Pengaturan**, pilih **Pembukuan**, lalu klik **Akun GL**.
 
-Halaman **Akun GL** digunakan untuk melihat daftar seluruh akun General Ledger yang terdaftar pada sistem per kantor beserta posisinya.
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1797583756553-r6wftbw2d5s-pengaturan-pembukuan-09-akun-gl.png?fm=auto&auto=compress%2Cformat&v=1797583758546" width="1440" height="900" alt="Halaman Akun GL dengan tanda pada tombol Sinkron Instansi, kolom Status, dan menu titik tiga berisi Edit dan Hapus" />
 
-[https://drive.google.com/file/d/1ovWW1A1\_hhIsDd4plwMgbOyZLoUmtjpf/view?usp=drive\_link](https://drive.google.com/file/d/1ovWW1A1_hhIsDd4plwMgbOyZLoUmtjpf/view?usp=drive_link)
+    Arti tanda pada gambar: (1) tombol **Sinkron Instansi**, (2) kolom **Status**, (3) menu titik tiga berisi **Edit** dan **Hapus**.
+  </Step>
 
-1. **Buka menu Akun GL**
+  <Step title="Baca tabelnya">
+    Kolom yang tampil: **Nama Akun** (diikuti nama kantor), **Buku Besar**, **Nomor Akun**, **Posisi Normal**, dan **Status** (**active** atau **inactive**). Menu titik tiga di paling kanan berisi aksi untuk baris itu.
+  </Step>
 
-Pada sidebar sebelah kiri, klik **Pengaturan → Pembukuan → Akun GL**.
+  <Step title="Cari">
+    Ketik di kotak **Cari** untuk mencari akun.
+  </Step>
+</Steps>
 
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785123850370-ovapmxd4fe-list-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1366" height="681" alt="" />
+Kalau tidak ada yang cocok, layar menampilkan **Belum ada akun GL**.
 
-2. **Lihat daftar data Akun GL**
+<Callout kind="info">
+  Di kanan atas ada tombol **Sinkron Instansi** dan **Sebar ke Semua Kantor**. Keduanya berlaku ke banyak kantor sekaligus, jadi hubungi tim Cazh bila ragu sebelum memakainya.
+</Callout>
 
-Sistem akan menampilkan tabel daftar akun beserta kolom **Nama Akun**, **Buku Besar**, **Nomor Akun**, **Posisi Normal**, **Status**, dan **Aksi**.
+## Menambah akun GL
 
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785123909804-uco3v1znr9-list-data-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1366" height="685" alt="" />
+<Steps>
+  <Step title="Klik Tambah Akun GL">
+    Tombol biru ada di pojok kanan atas halaman.
+  </Step>
 
-3. **Cari data Akun GL**
+  <Step title="Isi formulir">
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1797583763841-8r3qlsikwu-pengaturan-pembukuan-10-akun-gl-form.png?fm=auto&auto=compress%2Cformat&v=1797583765720" width="1440" height="900" alt="Form Tambah Akun GL dengan tanda pada Nama Akun, isian opsional, Status, dan tombol Simpan" />
 
-Ketik kata kunci nama atau nomor akun pada kolom **Cari** di sudut kanan atas tabel untuk menemukan data secara spesifik.
+    | Isian             | Keterangan                                                           |
+    | ----------------- | -------------------------------------------------------------------- |
+    | **Nama Akun**     | Wajib diisi. Contoh: Kas Kantor.                                     |
+    | **Buku Besar**    | Boleh dikosongkan. Pilih dari daftar.                                |
+    | **Kantor**        | Boleh dikosongkan. Pilih kantornya.                                  |
+    | **Posisi Normal** | Boleh dikosongkan. Pilih **DEBIT** atau **CREDIT**.                  |
+    | **Nomor Akun**    | Contoh: 1-101.                                                       |
+    | **Deskripsi**     | Boleh dikosongkan.                                                   |
+    | **Status**        | Default-nya **active**. Pilih **inactive** untuk menonaktifkan akun. |
+  </Step>
 
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785123978453-fqxeav0isfu-search-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1366" height="685" alt="" />
+  <Step title="Simpan">
+    Klik **Simpan**. Klik **Batal** kalau tidak jadi menambah.
+  </Step>
+</Steps>
 
-**Tambah Akun GL**
+## Mengubah dan menghapus
 
-Fitur **Tambah Akun GL** digunakan untuk menambahkan akun General Ledger baru ke dalam sistem per kantor.
+Klik titik tiga di baris akun, lalu pilih **Edit** atau **Hapus**. Halaman edit berjudul **Ubah Akun GL**. Ubah isiannya lalu klik **Simpan**.
 
-[https://drive.google.com/file/d/1k1zFuo6ZyuoXovLMB445bllvHjtT0njD/view?usp=drive\_link](https://drive.google.com/file/d/1k1zFuo6ZyuoXovLMB445bllvHjtT0njD/view?usp=drive_link)
-
-1. **Buka menu Akun GL**
-
-Pada sidebar sebelah kiri, klik **Pengaturan → Pembukuan → Akun GL**.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785123850370-ovapmxd4fe-list-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1366" height="681" alt="" />
-
-2. **Klik tombol Tambah Akun GL**
-
-Pada halaman utama **Akun GL**, klik tombol **+ Tambah Akun GL** di sudut kanan atas.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785124218569-achdv5yysu8-tambah-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1366" height="685" alt="" />
-
-3. **Isi formulir Tambah Akun GL**
-
-Lengkapi kolom informasi yang tersedia:
-
-- **Nama Akun:** Ketik nama akun GL.
-- **Buku Besar:** Pilih kelompok buku besar (opsional).
-- **Kantor:** Pilih kantor (opsional).
-- **Posisi Normal:** Pilih posisi normal akun (**DEBIT** / **CREDIT**).
-- **Nomor Akun:** Ketik nomor/kode akun GL.
-- **Deskripsi:** Ketik deskripsi akun (opsional).
-- **Status:** Pilih status akun (**active** / **inactive**).
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785124287641-fhv0o4pmpx-tambah-data-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1366" height="682" alt="" />
-
-4. **Simpan data Akun GL**
-
-Klik tombol **Simpan** untuk memasukkan data akun GL baru ke dalam sistem.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785124360739-7otf62puyjr-simpan-data-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1366" height="684" alt="" />
-
-**Edit Akun GL**
-
-Fitur **Edit Akun GL** digunakan untuk memperbarui atau mengubah informasi data akun General Ledger yang sudah terdaftar.
-
-[https://drive.google.com/file/d/17WgrqM0UpJBFfpxTHpW0dcCN80s5ex5e/view?usp=drive\_link](https://drive.google.com/file/d/17WgrqM0UpJBFfpxTHpW0dcCN80s5ex5e/view?usp=drive_link)
-
-1. **Buka menu Akun GL**
-
-Pada sidebar sebelah kiri, klik **Pengaturan → Pembukuan → Akun GL**.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785123850370-ovapmxd4fe-list-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1366" height="681" alt="" />
-
-2. **Pilih data yang akan diubah**
-
-Pada tabel **Akun GL**, cari akun yang ingin diperbarui, lalu klik ikon **Edit** (pensil) pada kolom **Aksi**.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785124734867-64rrwnsuhg5-edit-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1349" height="620" alt="" />
-
-3. **Edit data Akun GL**
-
-Ubah informasi pada formulir **Ubah Akun GL** sesuai kebutuhan Anda.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785124876403-8ipmoee97dc-edit-data-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1350" height="681" alt="" />
-
-4. **Simpan perubahan data**
-
-Klik tombol **Simpan** untuk memperbarui data akun GL pada sistem.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785124949487-ktm0v9sz0i-simpan-edit-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1350" height="681" alt="" />
-
-**Hapus Akun GL**
-
-Fitur **Hapus Akun GL** digunakan untuk menghapus data akun General Ledger yang sudah tidak digunakan dari sistem.
-
-[https://drive.google.com/file/d/16E3Iuv8s-Ks\_JaC5fsjYjIw9Cz5aLBFV/view?usp=drive\_link](https://drive.google.com/file/d/16E3Iuv8s-Ks_JaC5fsjYjIw9Cz5aLBFV/view?usp=drive_link)
-
-1. **Buka menu Akun GL**
-
-Pada sidebar sebelah kiri, klik **Pengaturan → Pembukuan → Akun GL**.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785123850370-ovapmxd4fe-list-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1366" height="681" alt="" />
-
-2. **Pilih data yang akan dihapus**
-
-Pada tabel **Akun GL**, cari akun yang ingin dihapus, lalu klik ikon **Hapus** (tempat sampah) pada kolom **Aksi**.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785125101065-nyvsxewodcq-hapus-akun-gl-pt-1.png?fm=auto&auto=compress%2Cformat" width="1349" height="620" alt="" />
-
-3. **Konfirmasi penghapusan data**
-
-Pada pesan konfirmasi yang muncul, klik tombol **Hapus** atau **Ya, Hapus** untuk menghapus data secara permanen.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785125168778-wnjvpm8lmq8-hapus-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1366" height="682" alt="" />
-
-**Sebar GL**
-
-Fitur **Sebar GL** digunakan untuk menyebarkan atau mengintegrasikan akun General Ledger ke seluruh kantor yang terdaftar pada sistem.
-
-[https://drive.google.com/file/d/1vYbuF8sq2C4NVURL\_T4CfiW9lq7jwYrB/view?usp=drive\_link](https://drive.google.com/file/d/1vYbuF8sq2C4NVURL_T4CfiW9lq7jwYrB/view?usp=drive_link)
-
-1. **Buka menu Akun GL**
-
-Pada sidebar sebelah kiri, klik **Pengaturan → Pembukuan → Akun GL**.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785123850370-ovapmxd4fe-list-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1366" height="681" alt="" />
-
-2. **Klik tombol Sebar ke Semua Kantor**
-
-Pada halaman utama **Akun GL**, klik tombol **Sebar ke Semua Kantor** yang terletak di sudut kanan atas tabel.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785125391378-honp01t36cq-sebar-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1366" height="685" alt="" />
-
-3. **Pilih General Ledger**
-
-Pada jendela modal **Sebar ke Semua Kantor**, pilih akun **General Ledger** yang ingin disebarkan.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785125498791-am5yjscwyya-pilih-data-sebar-kantor.png?fm=auto&auto=compress%2Cformat" width="1366" height="686" alt="" />
-
-4. **Proses penyebaran data**
-
-Klik tombol **Sebar** untuk memproses penyebaran akun GL tersebut ke seluruh kantor.
-
-<Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1785125560427-eayufnorscf-simpan-sebar-akun-gl.png?fm=auto&auto=compress%2Cformat" width="1366" height="686" alt="" />
-
+<Callout kind="warning">
+  Sebelum menghapus, pastikan akun tidak dipakai lagi. Kalau hanya ingin menyembunyikannya, ubah **Status** menjadi **inactive**.
+</Callout>
