@@ -2,257 +2,187 @@
 title: 'Keuangan: Pembukuan'
 description: >-
   Panduan pembukuan keuangan di CARDS School: jurnal, riwayat jurnal, laporan
-  posisi keuangan, laporan laba rugi, bagi hasil, dan migrasi akun.
+  umum, bagi hasil, dan migrasi akun.
 ---
-Menu Pembukuan digunakan admin sekolah untuk mencatat jurnal keuangan instansi, melihat laporan keuangan (posisi keuangan dan laba rugi), mengatur bagi hasil, serta memigrasikan saldo dari sistem keuangan sebelumnya. Seluruh fitur diakses melalui menu **Keuangan** → submenu **Pembukuan**.
+Menu Pembukuan dipakai admin sekolah untuk mencatat jurnal manual, melihat riwayat jurnal, membuka laporan keuangan, mengatur bagi hasil, dan mengisi saldo awal akun. Semua ada di menu **Keuangan** -> **Pembukuan**.
+
+Isi sidebar **Pembukuan** ada 5 menu: **Jurnal**, **Riwayat Jurnal**, **Laporan Umum**, **Bagi Hasil**, dan **Migrasi Akun**.
+
+<Callout kind="info">
+  Daftar akun dan template jurnal diatur di menu **Pengaturan** -> **Pembukuan**. Panduannya ada di halaman Pos Akun, Master Buku Besar, Buku Besar Umum, Akun GL, Template Jurnal Transaksi, dan Template Jurnal Sistem.
+</Callout>
 
 ## Jurnal
 
-Mencatat transaksi keuangan instansi sebagai entri jurnal pembukuan: pemasukan, pengeluaran, hutang-piutang, modal, hingga penyesuaian. Setiap entri memindahkan nilai dari satu akun ke akun lain dan menjadi dasar perhitungan laporan keuangan.
+Dipakai untuk mencatat transaksi yang tidak masuk lewat sistem, misalnya bayar listrik atau beli ATK, lengkap dengan lampiran bukti. Transaksi tagihan, tabungan, donasi, dan langganan sudah dicatat otomatis oleh sistem, jadi tidak perlu dicatat lagi di sini.
 
-link tutorial:\
-[https://drive.google.com/file/d/1ac4BGmy6BSvKAJsv6CLRngVOa0OHXPfk/view?usp=drive\_link](https://drive.google.com/file/d/1ac4BGmy6BSvKAJsv6CLRngVOa0OHXPfk/view?usp=drive_link)
+<Steps>
+  <Step title="Buka menu Pembukuan">
+    Login ke website, klik menu **Keuangan**, lalu pilih submenu **Pembukuan**.
 
-Admin dapat melakukan entri terhadap jurnal keuangan dengan langkah-langkah berikut:
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1797580541177-igt33xyjib-pembukuan-school-v3-01-menu-pembukuan.png?fm=auto&auto=compress%2Cformat&v=1797580543821" width="1440" height="900" alt="Menu Pembukuan di sidebar Keuangan" />
+  </Step>
 
-1. **Login** ke website dan klik menu **Keuangan**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786096204248-w1r5r5ojp5e-pasted-image-1786096202260.png?fm=auto&auto=compress%2Cformat" width="1030" height="537" alt="" />
-2. Pilih submenu **Pembukuan**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786096264685-jr7taxrdfk-pasted-image-1786096263232.png?fm=auto&auto=compress%2Cformat" width="1029" height="532" alt="" />
-3. Pilih **Jurnal** untuk membuka halaman entri jurnal
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786098125867-cqbw82s6qop-pasted-image-1786098124212.png?fm=auto&auto=compress%2Cformat" width="1149" height="600" alt="" />
-4. Isi form untuk membuat jurnal baru
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786098272489-tl7bylpwayc-pasted-image-1786098269097.pn?fm=auto&auto=compress%2Cformat" width="1149" height="595" alt="" />
-5. Klik button **Simpan Jurnal** untuk menyimpan jurnal yang telah dibuat
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786098368497-a69sek7fm8g-pasted-image-1786098367092.png?fm=auto&auto=compress%2Cformat" width="1155" height="601" alt="" />
-6. **&#xA0;**&#x53;etelah jurnal berhasil tersimpan, akan otomatis masuk ke **Riwayat Jurnal**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786098433597-45x6rf350u4-pasted-image-1786098432330.png?fm=auto&auto=compress%2Cformat" width="1153" height="600" alt="" />
+  <Step title="Buka halaman Jurnal">
+    Pilih **Jurnal**, lalu isi form berikut.
 
-Jenis transaksi jurnal yang tersedia:
+    | Isian              | Keterangan                                                    |
+    | ------------------ | ------------------------------------------------------------- |
+    | **Kantor**         | Wajib diisi. Kantor atau unit pemilik jurnal.                 |
+    | **Akun Debit**     | Wajib diisi. Tidak boleh sama dengan Akun Kredit.             |
+    | **Akun Kredit**    | Wajib diisi. Tidak boleh sama dengan Akun Debit.              |
+    | **Jumlah**         | Wajib diisi, harus lebih dari 0.                              |
+    | **Nama Jurnal**    | Wajib diisi.                                                  |
+    | **Tanggal Entri**  | Boleh tanggal mundur, tidak boleh tanggal yang belum terjadi. |
+    | **Catatan**        | Boleh dikosongkan.                                            |
+    | **Lampiran Bukti** | Unggah bukti transaksi (PDF, JPG, JPEG, atau PNG).            |
 
-| Jenis Transaksi | Label akun asal → tujuan                    |
-| --------------- | ------------------------------------------- |
-| Pemasukan       | Diambil Dari → Simpan Ke                    |
-| Pengeluaran     | Diambil Dari → Simpan Ke                    |
-| Hutang          | Hutang Dari → Simpan Ke                     |
-| Bayar Hutang    | Dibayar Menggunakan → Pembayaran Untuk      |
-| Piutang         | Diberikan Dari → Untuk                      |
-| Dibayar Piutang | Dibayar Dari → Simpan Ke                    |
-| Tambah Modal    | Penambahan Untuk → Modal Berupa             |
-| Tarik Modal     | Penarikan Berupa → Dari                     |
-| Penyesuaian     | Saldo Yang Berkurang → Saldo Yang Bertambah |
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1797580558954-ml34aot3qs-pembukuan-school-v3-02-jurnal-form.png?fm=auto&auto=compress%2Cformat&v=1797580560995" width="1440" height="900" alt="Form Jurnal dengan tanda pada kolom Kantor, Akun Debit, Akun Kredit, Jumlah, Lampiran Bukti, dan tombol Simpan Jurnal" />
 
-<Callout kind="info" collapsed="false">
-  Bagan akun sistem terbagi lima kategori: **Aset** (antara lain 101 Kas, 102 Tabungan Pada Bank, 103 Saldo CazhBox, 105 Piutang Usaha, 108 Aset Tetap & Inventaris, 111 Kas Tunai Tabungan), **Liabilitas** (201 Hutang Usaha, 202 Hutang Bank, 203 Hutang Pajak, 205 Simpanan Anggota), **Ekuitas** (301 Modal, 302 Hibah, 303 Prive, 304 Cadangan, 305 Saldo Laba/Rugi), **Pendapatan** (420 Pendapatan Produk/Jasa, 430 Pendapatan Lainnya, 440 Penerimaan Pembayaran Tagihan, 450 Pendapatan Pendaftaran Anggota, 460 Pendapatan Transaksi Tabungan), dan **Beban** (630 Tenaga Kerja, 640 Akomodasi & Transportasi, 650 Operasional, 660 Non Operasional, 670 Perlengkapan & ATK, 680 Sewa, 690 Penyusutan & Amortisasi, 611 Pajak, 612 Lain-lain).
+    Arti tanda pada gambar: (1) **Kantor**, (2) **Akun Debit**, (3) **Akun Kredit**, (4) **Jumlah**, (5) **Lampiran Bukti**, (6) **Simpan Jurnal**.
+  </Step>
+
+  <Step title="Simpan jurnal">
+    Klik **Simpan Jurnal**. Klik **Batal** kalau tidak jadi menyimpan. Jurnal yang tersimpan muncul di **Riwayat Jurnal** dengan jenis transaksi **Manual**.
+  </Step>
+</Steps>
+
+<Callout kind="warning">
+  Jurnal yang sudah tersimpan tidak bisa dibatalkan atau diubah dari dashboard sekolah (tidak ada tombolnya). Periksa dulu akun, jumlah, dan tanggal sebelum klik **Simpan Jurnal**.
 </Callout>
 
-
+Yang tidak bisa dilakukan di form ini: tanggal yang belum terjadi, Akun Debit sama dengan Akun Kredit, jumlah 0 atau minus, dan memakai akun dari kantor atau instansi lain. Satu jurnal hanya punya satu Akun Debit dan satu Akun Kredit.
 
 ## Riwayat Jurnal
 
-Melihat data jurnal pembukuan yang sudah pernah dibuat. abel Riwayat Jurnal menampilkan kolom Tanggal, No. Referensi, Keterangan, Akun Debit, Akun Kredit, Nominal, Status, dan Kantor (Instansi), diurutkan dari tanggal terbaru. Data dapat difilter berdasarkan Bulan, Tahun, Instansi, serta filter tambahan lainnya, dan dapat dicari melalui kolom pencarian. Riwayat jurnal dapat diekspor ke Excel melalui tombol Ekspor Excel, sementara entri jurnal baru dapat ditambahkan melalui tombol Entri Jurnal.
+Daftar semua entri jurnal, baik yang dibuat otomatis oleh sistem maupun yang dibuat manual.
 
-link tutorial:\
-[https://drive.google.com/file/d/1HOpbVrXfGPqj28dqn9Yfyf9d11dW6izq/view?usp=drive\_link](https://drive.google.com/file/d/1HOpbVrXfGPqj28dqn9Yfyf9d11dW6izq/view?usp=drive_link)
+<Steps>
+  <Step title="Buka Riwayat Jurnal">
+    Klik **Keuangan** -> **Pembukuan** -> **Riwayat Jurnal**. Tabel menampilkan kolom **Tanggal**, **No. Referensi**, **Keterangan**, **Akun Debit**, **Akun Kredit**, **Nominal**, **Status**, **Kantor**, dan **Operator**.
 
-Admin dapat mengelola mengelola Riwayat Jurnal dengan langkah-langkah berikut:
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1797580562682-h09dtvsn9ra-pembukuan-school-v3-03-riwayat-jurnal.png?fm=auto&auto=compress%2Cformat&v=1797580564596" width="1440" height="900" alt="Halaman Riwayat Jurnal dengan tanda pada tombol Entri Jurnal, Filter, Cari, Excel, dan filter Bulan dan Tahun" />
 
-1. **Login** ke website dan klik menu **Keuangan**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786096204248-w1r5r5ojp5e-pasted-image-1786096202260.png?fm=auto&auto=compress%2Cformat" width="1030" height="537" alt="" />
-2. Pilih submenu **Pembukuan**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786096264685-jr7taxrdfk-pasted-image-1786096263232.png?fm=auto&auto=compress%2Cformat" width="1029" height="532" alt="" />
-3. Pilih **Riwayat Jurnal**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786096344743-h74ci3stl3v-pasted-image-1786096342769.png?fm=auto&auto=compress%2Cformat" width="1030" height="534" alt="" />
-4. Sistem akan menampilkan lis&#x74;**&#xA0;Riwayat Jurnal**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786096538293-xcxe6pye9ti-Screenshot-2026-08-07-165320.png?fm=auto&auto=compress%2Cformat" width="1027" height="534" alt="" />
-5. Pengguna dapat memilih institusi yang akan ditampilkan di **Riwayat Jurnal**&#x20;
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786096628863-n6wvvvry2ih-pasted-image-1786096627585.png?fm=auto&auto=compress%2Cformat" width="1027" height="535" alt="" />
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786096597245-l7wyu89ssr-pasted-image-1786096595910.png?fm=auto&auto=compress%2Cformat" width="1029" height="529" alt="" />
-6. Pengguna dapat memfilter data yang ditampilkan berdasarkan status, jenis transaksi, bulan, dan tahun
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786096845476-d3ii1gtl0hc-pasted-image-1786096840341.png?fm=auto&auto=compress%2Cformat" width="1029" height="535" alt="" />
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786096791762-ee20ai09fe-pasted-image-1786096788914.png?fm=auto&auto=compress%2Cformat" width="1032" height="535" alt="" />
-7. Pengguna juga dapat mengekspor data **Riwayat Jurnal** kedalam file excell
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786097000904-qts1ug59gk9-pasted-image-1786096999348.png?fm=auto&auto=compress%2Cformat" width="1029" height="535" alt="" />
-8. Klik button **Jurnal Baru** untuk membuat atau menambah jurnal keuangan
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786097108298-3nxnbijg432-pasted-image-1786097105349.png?fm=auto&auto=compress%2Cformat" width="1027" height="529" alt="" />
-9. Pengguna juga dapat dengan mudah menemukan data riwayat jurnal menggunakan **Pencarian**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786097176747-041ybia402fj-pasted-image-1786097175411.png?fm=auto&auto=compress%2Cformat" width="1033" height="534" alt="" />
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1786097290310-wd80k2unhbj-pasted-image-1786097288686.png?fm=auto&auto=compress%2Cformat" width="1026" height="529" alt="" />
+    Arti tanda pada gambar: (1) **Entri Jurnal**, (2) **Filter**, (3) **Cari**, (4) **Excel**, (5) pilihan **Bulan** dan **Tahun**.
+  </Step>
 
+  <Step title="Saring daftar">
+    Klik **Filter** untuk menyaring berdasarkan **Kantor**, **Bulan**, **Tahun**, **Status** (**Berhasil** atau **Dibatalkan**), dan **Jenis Transaksi**. Ketik di kotak **Cari** untuk mencari entri. Klik **Hapus semua filter** untuk mengembalikan daftar.
 
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1797580565911-ree2vtj1op-pembukuan-school-v3-04-riwayat-filter.png?fm=auto&auto=compress%2Cformat&v=1797580568155" width="1440" height="900" alt="Panel Filter pada Riwayat Jurnal" />
+  </Step>
 
-## Laporan Posisi Keuangan
+  <Step title="Catat atau unduh">
+    Klik **Entri Jurnal** untuk membuat jurnal manual baru. Klik **Excel** untuk mengunduh daftar.
+  </Step>
+</Steps>
 
-Melihat laporan posisi keuangan pada setiap kantor.
+Jenis transaksi yang bisa muncul: **Manual**, **Tabungan**, **Tagihan Sekolah**, **Donasi**, **Langganan**, **Umum**, dan **Pembatalan Pembayaran Tagihan**. Status **Dibatalkan** muncul kalau sistem membalik sebuah transaksi, misalnya pembayaran tunai yang dibatalkan.
 
-<Callout kind="info" collapsed="false">
-  Laporan difilter berdasarkan **Kantor**, **Tahun** (wajib), dan **Bulan** (wajib); default tahun dan bulan berjalan. Laporan terdiri dari bagian **Aset**, **Liabilitas**, **Ekuitas**, dan total **Liabilitas + Ekuitas**. Export Excel menghasilkan file **Laporan Posisi Keuangan.xlsx**.
+Klik nama akun di tabel untuk melihat mutasi satu akun: **Saldo Awal**, **Debit**, **Kredit**, dan **Saldo Akhir**.
+
+## Laporan Umum
+
+Kumpulan laporan keuangan sekolah. Daftar laporannya mengikuti template yang diterbitkan Cazh, jadi kalau ada laporan baru, otomatis muncul di sini.
+
+<Callout kind="info">
+  Menu lama **Laporan Posisi Keuangan** dan **Laporan Laba Rugi** sudah tidak ada di sidebar. Gantinya adalah **Laporan Umum**.
 </Callout>
 
-Admin dapat melihat data pembukuan laporan posisi keuangan pada setiap kantor. Langkah untuk akses laporan posisi keuangan:
+<Steps>
+  <Step title="Buka Laporan Umum">
+    Klik **Keuangan** -> **Pembukuan** -> **Laporan Umum**.
 
-Link Video : [https://drive.google.com/file/d/1LBlxVECiioWUH2Tyl0SIoOF1qpNTH-aq/view?usp=sharing](https://drive.google.com/file/d/1LBlxVECiioWUH2Tyl0SIoOF1qpNTH-aq/view?usp=sharing)
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1797580569233-5tmrg0ly3zp-pembukuan-school-v3-05-laporan-umum.png?fm=auto&auto=compress%2Cformat&v=1797580570953" width="1440" height="900" alt="Halaman Laporan Umum dengan tanda pada kartu COA dan Neraca" />
 
-1. Login ke website, lalu klik menu **Keuangan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598585547-o3kedmy9ni-pasted-image-1784598581141.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-2. Kemudian, klik submenu **Pembukuan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598633218-hpczkp7fpum-pasted-image-1784598629471.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" style="width: 1365px; height: auto; cursor: pointer;" />
-3. Kemudian, klik submenu **Laporan Posisi Keuangan.**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598694538-jpqhk0pwukh-pasted-image-1784598690720.png?fm=auto&auto=compress%2Cformat" width="1365" height="631" alt="" />
-4. Sistem akan menampilkan halaman **Laporan Posisi Keuangan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598758565-mk383yoe0ep-pasted-image-1784598754520.png?fm=auto&auto=compress%2Cformat" width="1373" height="649" alt="" />
-5. Sistem akan menampilkan posisi keuangan pada posisi aktiva dan pasiva.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598790338-t461d652btl-pasted-image-1784598786403.png?fm=auto&auto=compress%2Cformat" width="1365" height="631" alt="" />
+    Arti tanda pada gambar: (1) **COA**, (2) **Neraca**.
+  </Step>
 
-## Laporan Laba Rugi
+  <Step title="Pilih laporan dan periode">
+    Pilih **Kantor** (atau **Semua Kantor**) dan **Periode** atau **Per Tanggal**. Klik kartu laporan yang ingin dibuka. Gunakan tombol **Ekspor Excel** untuk mengunduh.
+  </Step>
+</Steps>
 
-Melihat laporan laba rugi pada setiap kantor.
+| Laporan                      | Isi                                                                                                                                                                                   |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Neraca** dan **Laba Rugi** | Mengikuti template, dihitung dari akun milik sekolah sendiri.                                                                                                                         |
+| **Arus Kas**                 | Aktivitas Operasi, Investasi, dan Pendanaan, serta Kas Awal dan Kas Akhir. Baris **Selisih** membandingkan kas akhir laporan ini dengan kas di buku besar, untuk membantu pengecekan. |
+| **COA**                      | Satu baris per akun: saldo awal, mutasi, dan saldo akhir. Bisa dicari dengan nama akun, kode, atau sub kelompok. Di bawahnya ada **Total Saldo Akhir Seluruh Akun**.                  |
 
-<Callout kind="info" collapsed="false">
-  Laporan difilter berdasarkan **Kantor**, **Tahun**, dan **Bulan**, dan terdiri dari bagian **Pendapatan** dan **Beban** beserta totalnya. Export Excel menghasilkan file **Laporan Laba Rugi.xlsx**.
+## Bagi Hasil
+
+Dipakai untuk membagi laba bersih ke penerima bagi hasil. Ada dua halaman: **Pengaturan** dan **Laporan**.
+
+### Pengaturan penerima
+
+<Steps>
+  <Step title="Buka Pengaturan Bagi Hasil">
+    Klik **Keuangan** -> **Pembukuan** -> **Bagi Hasil**, lalu buka halaman pengaturan.
+
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1797580572315-cw9lh1p2eqj-pembukuan-school-v3-06-bagi-hasil-pengaturan.png?fm=auto&auto=compress%2Cformat&v=1797580574200" width="1440" height="900" alt="Pengaturan Bagi Hasil dengan tanda pada tombol Tambah Penerima Bagi Hasil, Excel, dan kolom tabel" />
+
+    Arti tanda pada gambar: (1) **Tambah Penerima Bagi Hasil**, (2) **Excel**, (3) kolom tabel.
+  </Step>
+
+  <Step title="Tambah penerima">
+    Klik **Tambah Penerima Bagi Hasil**, lalu isi:
+
+    | Isian              | Keterangan                                |
+    | ------------------ | ----------------------------------------- |
+    | **Nama Penerima**  | Wajib diisi.                              |
+    | **Persentase (%)** | Wajib diisi, antara 0 sampai 100.         |
+    | **Kantor**         | Pilih satu kantor, atau **Semua Kantor**. |
+    | **Sumber**         | Wajib diisi. Sumber laba yang dibagi.     |
+  </Step>
+</Steps>
+
+Gunakan kotak **Cari** untuk mencari penerima dan tombol **Excel** untuk mengunduh daftar. Penerima dengan kantor **Semua Kantor** berlaku di semua kantor.
+
+### Laporan bagi hasil
+
+<Steps>
+  <Step title="Buka Laporan Bagi Hasil">
+    Buka halaman laporan, lalu pilih **Kantor** (atau **Semua Kantor**), **Bulan**, dan **Tahun**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1797580575280-r0etqp7cqtn-pembukuan-school-v3-07-bagi-hasil-laporan.png?fm=auto&auto=compress%2Cformat&v=1797580577894" width="1440" height="900" alt="Laporan Bagi Hasil dengan tanda pada filter Bulan dan Tahun, tombol Ekspor Excel, dan kolom tabel" />
+
+    Arti tanda pada gambar: (1) pilihan **Bulan** dan **Tahun**, (2) **Ekspor Excel**, (3) kolom tabel.
+  </Step>
+</Steps>
+
+Kolom laporan dari kiri: **Kantor**, **Penerima**, **Persentase**, **Laba Bersih**, dan **Bagi Hasil**. Barisnya ditutup dengan **Total**. Bagi Hasil dihitung dari Laba Bersih dikali Persentase. Laba bersih diambil dari Laba/Rugi berjalan kantor itu.
+
+<Callout kind="info">
+  Bagi Hasil hanya laporan. Halaman ini tidak membuat jurnal dan tidak memindahkan saldo.
 </Callout>
-
-Admin dapat melihat data pembukuan laporan Laba Rugi pada setiap kantor. Langkah untuk akses laporan laba rugi:
-
-Link Video : [https://drive.google.com/file/d/1pmsqJTvxYsQkvV2aMQtFwOAtzV35KHta/view?usp=sharing](https://drive.google.com/file/d/1pmsqJTvxYsQkvV2aMQtFwOAtzV35KHta/view?usp=sharing)
-
-1. Login ke website, lalu klik menu **Keuangan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598585547-o3kedmy9ni-pasted-image-1784598581141.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-2. Kemudian, klik submenu **Pembukuan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598633218-hpczkp7fpum-pasted-image-1784598629471.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-3. Kemudian, klik submenu **Laporan Laba Rugi.**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598960381-filedj7plw-Keuangan---Laporan-Laba-Rugi.Keuangan - Laporan Laba Rugi?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-4. Sistem akan menampilkan halaman **Laporan Laba Rugi**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784599000845-32fd1r46pd2-Keuangan---Halaman-Laporan-Laba-Rugi.Keuangan - Halaman Laporan Laba Rugi?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-5. Sistem akan menampilkan laporan keuangan pada setiap kantor.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784599074543-vkjwrd0kimn-Keuangan---Laporan-Keuangan-Setiap-Kantor.Keuangan - Laporan Keuangan Setiap Kantor?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-
-## List Pengaturan Bagi Hasil
-
-Melihat daftar pengaturan bagi hasil yang telah dibuat.
-
-Admin dapat melihat list data bagi hasil. Langkah untuk akses list bagi hasil:
-
-Link Video :[https://drive.google.com/file/d/1uhfcNI8AT7LiHGIPnpARIvI5IM4mYrVA/view?usp=sharing](https://drive.google.com/file/d/1uhfcNI8AT7LiHGIPnpARIvI5IM4mYrVA/view?usp=sharing)
-
-1. Login ke website, lalu klik menu **Keuangan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598585547-o3kedmy9ni-pasted-image-1784598581141.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-2. Kemudian, klik submenu **Pembukuan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598633218-hpczkp7fpum-pasted-image-1784598629471.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-3. Kemudian, klik submenu **Bagi Hasil.**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784653830300-feafcl9taos-Pembukuan---Bagi-Hasil.Pembukuan - Bagi Hasil?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-4. Kemudian, klik submenu **Pengaturan,**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784653868056-hf29cywdpdw-Pembukuan---Bagi-Hasil---Pengaturan.Pembukuan - Bagi Hasil - Pengaturan?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-5. Sistem akan menampilkan halaman **List Bagi Hasil**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784653938134-eeehhxarumn-Pembukuan---Bagi-Hasil---Pengaturan---List-Bagi-Hasil.Pembukuan - Bagi Hasil - Pengaturan - List Bagi Hasil?fm=auto&auto=compress%2Cformat" width="1363" height="632" alt="" />
-
-## Tambah Pengaturan Bagi Hasil
-
-Menentukan siapa penerima bagi hasil keuangan kantor beserta persentasenya. Pengaturan ini menjadi dasar perhitungan pada Laporan Bagi Hasil.
-
-Admin dapat menambah data pengaturan bagi hasil. Langkah untuk akses tambah data bagi hasil:
-
-Link Video : [https://drive.google.com/file/d/1CBFu7jpngpO\_N-4zyAJtF-KhvbfR84BI/view?usp=sharing](https://drive.google.com/file/d/1CBFu7jpngpO_N-4zyAJtF-KhvbfR84BI/view?usp=sharing)
-
-1. Login ke website, lalu klik menu **Keuangan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598585547-o3kedmy9ni-pasted-image-1784598581141.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-2. Kemudian, klik submenu **Pembukuan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598633218-hpczkp7fpum-pasted-image-1784598629471.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-3. Kemudian, klik submenu **Bagi Hasil.**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784653830300-feafcl9taos-Pembukuan---Bagi-Hasil.Pembukuan - Bagi Hasil?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-4. Kemudian, klik submenu **Pengaturan,**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784653868056-hf29cywdpdw-Pembukuan---Bagi-Hasil---Pengaturan.Pembukuan - Bagi Hasil - Pengaturan?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-5. Kemudian, klik tombol **Tambah.**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784654105913-ookg7yug68-Pembukuan---Bagi-Hasil---Pengaturan---Tambah.Pembukuan - Bagi Hasil - Pengaturan - Tambah?fm=auto&auto=compress%2Cformat" width="1363" height="632" alt="" />
-6. Sistem akan menampilkan halaman **Tambah Bagi Hasil**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784654163675-4gqtnn8lbcu-Pembukuan---Bagi-Hasil---Pengaturan---Tambah-Penerima.Pembukuan - Bagi Hasil - Pengaturan - Tambah Penerima?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-7. Admin mengisi semua form tambah bagi hasil yang terdiri dari:
-   1. Nama Penerima
-      <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784654313783-yj416xj7d0d-Pembukuan---Bagi-Hasil---Pengaturan---Tambah---Nama-Penerima.Pembukuan - Bagi Hasil - Pengaturan - Tambah - Nama Penerima?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-   2. Persentase
-      <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784654362261-u2iergeqy4-Pembukuan---Bagi-Hasil---Pengaturan---Tambah-Penerima---Persentase.Pembukuan - Bagi Hasil - Pengaturan - Tambah Penerima - Persentase?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-   3. Kantor
-      <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784654394685-h6ovge09bzv-Pembukuan---Bagi-Hasil---Pengaturan---Tambah-Penerima---Kantor.Pembukuan - Bagi Hasil - Pengaturan - Tambah Penerima - Kantor?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-   4. Sumber
-      <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784654438725-pq4xx3f68s8-Pembukuan---Bagi-Hasil---Pengaturan---Tambah-Penerima---Sumber-Dana.Pembukuan - Bagi Hasil - Pengaturan - Tambah Penerima - Sumber Dana?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-
-## Edit Pengaturan Bagi Hasil
-
-Memperbarui penerima, persentase, kantor, atau sumber pada pengaturan bagi hasil yang sudah ada. Perhitungan pada Laporan Bagi Hasil mengikuti pengaturan ini.
-
-Admin dapat Mengubah data pengaturan bagi hasil. Langkah untuk akses mengubah data bagi hasil:
-
-Link Video : [https://drive.google.com/file/d/1CBFu7jpngpO\_N-4zyAJtF-KhvbfR84BI/view?usp=sharing](https://drive.google.com/file/d/1CBFu7jpngpO_N-4zyAJtF-KhvbfR84BI/view?usp=sharing)
-
-1. Login ke website, lalu klik menu **Keuangan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598585547-o3kedmy9ni-pasted-image-1784598581141.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-2. Kemudian, klik submenu **Pembukuan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598633218-hpczkp7fpum-pasted-image-1784598629471.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-3. Kemudian, klik submenu **Bagi Hasil.**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784653830300-feafcl9taos-Pembukuan---Bagi-Hasil.Pembukuan - Bagi Hasil?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-4. Kemudian, klik submenu **Pengaturan.**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784653868056-hf29cywdpdw-Pembukuan---Bagi-Hasil---Pengaturan.Pembukuan - Bagi Hasil - Pengaturan?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-5. Kemudian, klik tombol **Edit.**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784654518181-32o3ywss9yx-Pembukuan---Bagi-Hasil---Pengaturan---Edit.Pembukuan - Bagi Hasil - Pengaturan - Edit?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-6. Sistem akan menampilkan halaman **Edit Bagi Hasil**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784654595976-tm978n4nxrg-Pembukuan---Bagi-Hasil---Pengaturan--Edit---Ubah-Penerima.Pembukuan - Bagi Hasil - Pengaturan -Edit - Ubah Penerima?fm=auto&auto=compress%2Cformat" width="1365" height="629" alt="" />
-7. Admin mengisi semua form tambah bagi hasil yang terdiri dari:
-   1. Nama Penerima
-      <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784654803782-vnclwkw3ay-Pembukuan---Bagi-Hasil---Pengaturan---Edit-Bagi-Hasil---Nama.Pembukuan - Bagi Hasil - Pengaturan - Edit Bagi Hasil - Nama?fm=auto&auto=compress%2Cformat" width="1365" height="634" alt="" />
-   2. Persentase
-      <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784654842779-eq0vgnfa8h4-Pembukuan---Bagi-Hasil---Pengaturan---Edit-Bagi-Hasil----Persentase.Pembukuan - Bagi Hasil - Pengaturan - Edit Bagi Hasil  - Persentase?fm=auto&auto=compress%2Cformat" width="1365" height="634" alt="" />
-   3. Kantor
-      <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784654879490-hhrx0dwyy3s-Pembukuan---Bagi-Hasil---Pengaturan---Edit-Bagi-Hasil---Kantor.Pembukuan - Bagi Hasil - Pengaturan - Edit Bagi Hasil - Kantor?fm=auto&auto=compress%2Cformat" width="1365" height="634" alt="" />
-   4. Sumber
-      <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784654915482-l39rrk47r4-Pembukuan---Bagi-Hasil---Pengaturan---Edit-Bagi-Hasil---Sumber.Pembukuan - Bagi Hasil - Pengaturan - Edit Bagi Hasil - Sumber?fm=auto&auto=compress%2Cformat" width="1365" height="634" alt="" />
-
-## Laporan Bagi Hasil
-
-Melihat laporan data bagi hasil.
-
-Admin dapat melihat laporan data bagi hasil. Langkah untuk akses laporan data bagi hasil:
-
-Link Video : [https://drive.google.com/file/d/1w6qPLu-H8whdMp3\_bOhv8IXtXZn7tCBU/view?usp=sharing](https://drive.google.com/file/d/1w6qPLu-H8whdMp3_bOhv8IXtXZn7tCBU/view?usp=sharing)
-
-1. Login ke website, lalu klik menu **Keuangan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598585547-o3kedmy9ni-pasted-image-1784598581141.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-2. Kemudian, klik submenu **Pembukuan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598633218-hpczkp7fpum-pasted-image-1784598629471.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-3. Kemudian, klik submenu **Bagi Hasil.**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784653830300-feafcl9taos-Pembukuan---Bagi-Hasil.Pembukuan - Bagi Hasil?fm=auto&auto=compress%2Cformat" width="1365" height="630" alt="" />
-4. Kemudian, klik submenu **Laporan,**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784655263330-09zjvlajl3w-Pembukuan---Bagi-Hasil---Laporan.Pembukuan - Bagi Hasil - Laporan?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-5. Sistem akan menampilkan **Laporan Bagi Hasil**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784655337207-86wkbybkzlr-Pembukuan---Bagi-Hasil---Laporan---List-Bagi-Hasil.Pembukuan - Bagi Hasil - Laporan - List Bagi Hasil?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-
-### Informasi yang ditampilkan
-
-Laporan Bagi Hasil difilter berdasarkan **Kantor**, **Tahun**, dan **Bulan**, dan menampilkan kolom: **Instansi**, **Penerima**, **% Bagi Hasil**, dan **Jumlah Bagi Hasil**, dihitung dari total pendapatan dan beban tiap kantor pada periode tersebut.
-
-
 
 ## Migrasi Akun
 
-Memindahkan saldo dari sistem keuangan sebelumnya ke sistem CARDS School: mengisi saldo awal akun-akun pembukuan agar laporan keuangan melanjutkan angka dari sistem lama. Biasanya dilakukan sekali di awal penggunaan fitur pembukuan.
+Dipakai untuk mengisi saldo awal akun, biasanya saat sekolah baru pindah dari pembukuan lama. Keterangan di halaman: "Setel saldo awal akun atau impor dari Excel".
 
-<Callout kind="info" collapsed="false">
-  Migrasi akun hanya menampilkan akun internal sistem (akun eksternal seperti Saldo CazhBox dan Saldo Laba/Rugi dihitung otomatis), dan penyimpanan saldo awal memerlukan verifikasi **PIN**.
+<Steps>
+  <Step title="Buka Migrasi Akun">
+    Klik **Keuangan** -> **Pembukuan** -> **Migrasi Akun**.
+
+    <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1797580579168-4cdp38hrzor-pembukuan-school-v3-08-migrasi-akun.png?fm=auto&auto=compress%2Cformat&v=1797580581189" width="1440" height="900" alt="Halaman Migrasi Akun dengan tanda pada Kantor, Tanggal, Impor Excel, dan kolom Saldo Awal Baru" />
+
+    Arti tanda pada gambar: (1) **Kantor**, (2) **Tanggal**, (3) **Impor Excel**, (4) **Saldo Awal Baru**.
+  </Step>
+
+  <Step title="Isi saldo awal">
+    Pilih **Kantor**. Tabel menampilkan **Nomor Akun**, **Nama Akun**, **Saldo Saat Ini**, dan **Saldo Awal Baru** (sudah terisi sama dengan saldo saat ini, ubah yang perlu). Isi **Tanggal**, lalu klik **Simpan Saldo Awal**.
+  </Step>
+
+  <Step title="Atau impor dari Excel">
+    Klik **Impor Excel**, lalu unggah file dengan kolom **nomor\_akun** dan **saldo** (judul kolom di baris pertama). Hasil impor menampilkan jumlah yang berhasil, gagal, dan dilewati (baris yang saldonya kosong).
+  </Step>
+</Steps>
+
+<Callout kind="warning">
+  Mengisi saldo awal pada akun yang sudah punya transaksi akan menggeser saldo berjalan. Setiap perubahan tercatat sebagai selisihnya.
 </Callout>
 
-Migrasi akun memindahkan saldo dari sistem keuangan sebelumnya. Pastikan seluruh data yang diisi sudah benar sebelum menjalankan migrasi.
-
-Admin dapat memindahkan saldo dari keuangan sebelumnya ke sistem cards school. Langkah untuk akses migrasi data akun:
-
-Link Video : [https://drive.google.com/file/d/1GOk44P0hROlAJWDDrNwyTZHob-LHmLyJ/view?usp=sharing](https://drive.google.com/file/d/1GOk44P0hROlAJWDDrNwyTZHob-LHmLyJ/view?usp=sharing)
-
-1. Login ke website, lalu klik menu **Keuangan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598585547-o3kedmy9ni-pasted-image-1784598581141.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-2. Kemudian, klik submenu **Pembukuan**.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784598633218-hpczkp7fpum-pasted-image-1784598629471.png?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-3. Kemudian, klik submenu **Migrasi Akun.**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784656961264-eiwdjcjlccr-Pembukuan---Migrasi-Akun.Pembukuan - Migrasi Akun?fm=auto&auto=compress%2Cformat" width="1365" height="636" alt="" />
-4. Sistem akan menampilkan form untuk **Migrasi Akun.**
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784657250466-2a9s63v8voa-Pembukuan---Migrasi-Akun---Form.Pembukuan - Migrasi Akun - Form?fm=auto&auto=compress%2Cformat" width="1365" height="660" alt="" />
-5. Admin dapat mengisi semua form untuk migrasi akun.
-   <Image src="https://blob-cdn.documentation.ai/org-9f0069f2-e3f7-48a0-be6a-ee3f46a1d606/doc-0793c7e9-51db-4bf5-85cf-91406e00f125/1784657775318-2s2h2ykin4f-Pembukuan---Migrasi-Akun---Form-Isi.Pembukuan%20-%20Migrasi%20Akun%20-%20Form%20Isi?fm=auto&auto=compress%2Cformat" width="1365" height="632" alt="" />
-
+- **Simpan Saldo Awal** berlaku sekaligus: kalau ada yang salah, tidak ada akun yang tersimpan.
+- **Impor Excel** diproses per baris: baris yang salah dilewati, baris lain tetap masuk.
+- Anda hanya bisa mengisi saldo awal untuk kantor di instansi Anda sendiri.
+- **Riwayat Migrasi** mencatat siapa mengubah saldo awal, kapan, dan berapa akun. Jenisnya **Manual**, **Impor Excel**, **Reset Data**, atau **Restore Data**. Detailnya menampilkan saldo awal sebelum, sesudah, dan selisihnya per akun.
